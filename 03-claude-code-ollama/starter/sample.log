@@ -1,0 +1,9 @@
+INFO api started
+WARNING request latency above target
+ERROR upstream connection failed
+DEBUG retry scheduled
+
+TRACE diagnostic detail
+info worker ready
+warning queue backlog
+eRrOr retry failed
